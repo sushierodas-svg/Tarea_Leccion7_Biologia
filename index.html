@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad: Entrevista de Tradición Oral - Colegio Escolaris</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        escOrange: '#db6015',
+                        escGold: '#f7be00',
+                        escBlue: '#244b5a',
+                        escRed: '#993921',
+                        escLight: '#f0f8ff',
+                        escWhite: '#ffffff',
+                    },
+                    fontFamily: {
+                        sans: ['Segoe UI', 'Tahoma', 'Geneva', 'Verdana', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #f0f8ff; }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f0f8ff; }
+        ::-webkit-scrollbar-thumb { background: #244b5a; border-radius: 4px; }
+        
+        .pulse-icon {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="text-escBlue font-sans antialiased p-4 md:p-8">
+
+    <div class="max-w-3xl mx-auto space-y-6">
+        
+        <!-- Encabezado -->
+        <header class="bg-white p-8 rounded-3xl shadow-lg border-t-8 border-escBlue text-center relative overflow-hidden">
+            <div class="absolute -top-4 -right-4 text-7xl opacity-10">🎙️</div>
+            
+            <h3 class="text-escGold font-bold text-sm md:text-base tracking-widest uppercase mb-2">Colegio Escolaris</h3>
+            <h1 class="text-3xl md:text-4xl font-extrabold text-escBlue mb-4">Entrevista de Tradición Oral</h1>
+            
+            <div class="flex flex-wrap justify-center gap-2 text-sm font-semibold mb-4">
+                <span class="bg-escLight text-escBlue px-4 py-2 rounded-full border border-blue-200">Materia: Biología</span>
+                <span class="bg-escLight text-escBlue px-4 py-2 rounded-full border border-blue-200">5° Bachillerato</span>
+            </div>
+            
+            <p class="text-gray-600 mt-2 max-w-xl mx-auto">
+                Conecta con las generaciones pasadas y descubre cómo la herencia inmaterial vive en las historias y costumbres de tu familia o comunidad.
+            </p>
+        </header>
+
+        <!-- Tarjeta de Tiempo (Importante) -->
+        <div class="bg-escOrange text-white p-6 rounded-2xl shadow-md flex items-center gap-4">
+            <div class="text-4xl pulse-icon">⏱️</div>
+            <div>
+                <h3 class="font-bold text-xl mb-1">Reglas de tiempo de la grabación</h3>
+                <p class="text-white/90">Para mantener la calidad y el enfoque de la entrevista, tu archivo de audio o video debe durar:</p>
+                <div class="flex gap-4 mt-2 font-bold bg-white/20 p-2 rounded-lg inline-flex">
+                    <span>Mínimo: 1.5 minutos</span>
+                    <span>|</span>
+                    <span>Máximo: 3.0 minutos</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Instrucciones Paso a Paso -->
+        <div class="bg-white p-8 rounded-3xl shadow-lg">
+            <h2 class="text-2xl font-bold text-escBlue mb-6 flex items-center gap-2">
+                <span class="text-escGold text-3xl">📋</span> Instrucciones Paso a Paso
+            </h2>
+            
+            <ol class="space-y-6 relative border-l-2 border-gray-200 ml-4 pl-6">
+                <!-- Paso 1 -->
+                <li class="relative">
+                    <span class="absolute -left-9 bg-escBlue text-white w-6 h-6 rounded-full flex items-center justify-center font-bold text-sm">1</span>
+                    <h4 class="font-bold text-lg text-escBlue">Elige a tu entrevistado</h4>
+                    <p class="text-gray-600 mt-1">Busca a una persona mayor de tu familia o comunidad (abuelo/a, tío/a mayor, o un vecino con mucha historia). Pregúntale si está dispuesto(a) a contarte algunas anécdotas.</p>
+                </li>
+                
+                <!-- Paso 2 -->
+                <li class="relative">
+                    <span class="absolute -left-9 bg-escBlue text-white w-6 h-6 rounded-full flex items-center justify-center font-bold text-sm">2</span>
+                    <h4 class="font-bold text-lg text-escBlue">Prepara tu equipo</h4>
+                    <p class="text-gray-600 mt-1">Usa tu teléfono celular para grabar. Puedes elegir grabar <strong>solo el audio</strong> (usando la grabadora de voz) o <strong>video</strong>. Asegúrate de estar en un lugar sin mucho ruido de fondo.</p>
+                </li>
+                
+                <!-- Paso 3 -->
+                <li class="relative">
+                    <span class="absolute -left-9 bg-escOrange text-white w-6 h-6 rounded-full flex items-center justify-center font-bold text-sm">3</span>
+                    <h4 class="font-bold text-lg text-escOrange">Realiza las preguntas clave</h4>
+                    <p class="text-gray-600 mt-1 mb-3">Guía la conversación utilizando estas tres preguntas fundamentales:</p>
+                    
+                    <div class="bg-gray-50 p-4 rounded-xl space-y-3 border border-gray-200">
+                        <div class="flex gap-3 items-start">
+                            <span class="text-xl mt-1">👻</span>
+                            <div>
+                                <strong class="text-escBlue">Leyendas:</strong>
+                                <span class="text-gray-700 block">"¿Qué historia, leyenda o cuento tradicional le relataban cuando era niño(a)?"</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-3 items-start">
+                            <span class="text-xl mt-1">🍲</span>
+                            <div>
+                                <strong class="text-escBlue">Gastronomía:</strong>
+                                <span class="text-gray-700 block">"¿Qué platillo tradicional preparaba su familia antes, que hoy en día ya casi no se hace o ha cambiado?"</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-3 items-start">
+                            <span class="text-xl mt-1">🌳</span>
+                            <div>
+                                <strong class="text-escBlue">Cosmovisión:</strong>
+                                <span class="text-gray-700 block">"¿Cómo cree usted que era el respeto o la relación de las personas con la naturaleza en su época comparada con la de hoy?"</span>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Paso 4 -->
+                <li class="relative">
+                    <span class="absolute -left-9 bg-escBlue text-white w-6 h-6 rounded-full flex items-center justify-center font-bold text-sm">4</span>
+                    <h4 class="font-bold text-lg text-escBlue">Redacta tu conclusión personal</h4>
+                    <p class="text-gray-600 mt-1">Después de escuchar la grabación, escribe un párrafo reflexionando sobre cómo esta entrevista te ayudó a comprender mejor tu herencia inmaterial.</p>
+                </li>
+            </ol>
+        </div>
+
+        <!-- Entregables -->
+        <div class="grid md:grid-cols-2 gap-6">
+            <!-- Qué entregar -->
+            <div class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-escGold">
+                <h3 class="font-bold text-escBlue text-xl mb-4 flex items-center gap-2">
+                    <span>📤</span> ¿Qué debes subir a Canvas?
+                </h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span class="leading-relaxed">El archivo de <strong>Audio</strong> (.mp3/m4a) o <strong>Video</strong> (.mp4).</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-gray-700">
+                        <svg class="w-5 h-5 text-green-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span class="leading-relaxed">Un documento corto (Word/PDF) o comentario con tu <strong>párrafo de conclusión</strong>.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Criterios -->
+            <div class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-escOrange">
+                <h3 class="font-bold text-escBlue text-xl mb-4 flex items-center gap-2">
+                    <span>✅</span> Criterios de Evaluación
+                </h3>
+                <ul class="space-y-2 text-sm text-gray-700">
+                    <li class="flex justify-between border-b border-gray-100 pb-1">
+                        <span>Contenido (Abordó los temas indicados)</span> <strong class="text-escBlue">1 punto</strong>
+                    </li>
+                    <li class="flex justify-between border-b border-gray-100 pb-1">
+                        <span>Calidad de la conclusión escrita</span> <strong class="text-escBlue">1 punto</strong>
+                    </li>
+                    <li class="flex justify-between pb-1">
+                        <span>Calidad de audio o video (se entiende)</span> <strong class="text-escBlue">1 punto</strong>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
